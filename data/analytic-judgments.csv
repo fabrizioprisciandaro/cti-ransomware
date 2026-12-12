@@ -1,0 +1,4 @@
+judgment_id,judgment,confidence,basis,limitation
+AJ-01,LockBit 3.0 reporting is a useful defensive threat model,Moderate,S1 documents the RaaS model and reported TTPs,Applicability depends on organizational exposure
+AJ-02,Behavioural correlation is preferable to attribution based on one IOC,High,S1 reports affiliate TTP variation,Incident-specific evidence remains necessary
+AJ-03,Historical indicators require revalidation,High,S1 is a dated advisory,No live IOC validation performed

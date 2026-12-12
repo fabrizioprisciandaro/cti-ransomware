@@ -1,0 +1,5 @@
+source_id,publisher,title,publication_date,source_type,role_in_analysis,url,reliability,limitations
+S1,CISA FBI MS-ISAC,#StopRansomware: LockBit 3.0 (AA23-075A),2023-03-16,Joint government advisory,Primary source for LockBit 3.0 RaaS characterization and reported TTPs/IOCs,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-075a,High authority and direct relevance,Historical snapshot; indicator freshness must be independently validated
+S2,CISA,Understanding Ransomware Threat Actors: LockBit,2023-06-14,Joint government advisory,Additional LockBit actor and affiliate context,https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-165a,High authority and direct relevance,Check exact advisory URL and current availability; historical publication
+S3,CISA,#StopRansomware Guide,2023-09-06,Government guidance,General defensive recommendations,https://www.cisa.gov/stopransomware/ransomware-guide,High authority,General ransomware guidance rather than LockBit-specific attribution
+S4,MITRE,ATT&CK Knowledge Base,Continuously maintained,Knowledge base,Technique taxonomy,https://attack.mitre.org/,High authority for taxonomy,Taxonomy is not incident evidence

@@ -1,0 +1,10 @@
+technique_id,technique_name,tactic,source_id,assessment_note,confidence
+T1133,External Remote Services,Initial Access,S1,Remote access pathways described in the advisory; validate exact technique context,Medium
+T1566,Phishing,Initial Access,S1,Phishing campaigns listed as an initial access method,High
+T1078,Valid Accounts,Initial Access,S1,Abuse of valid accounts is described,High
+T1190,Exploit Public-Facing Application,Initial Access,S1,Exploitation of public-facing applications is described,High
+T1082,System Information Discovery,Discovery,S1,System and environment enumeration described,High
+T1021,Remote Services,Lateral Movement,S1,Remote service use is discussed; not universal to every intrusion,Medium
+T1486,Data Encrypted for Impact,Impact,S1,Ransomware encryption behaviour described,High
+T1490,Inhibit System Recovery,Impact,S1,Deletion of shadow copies/recovery inhibition described,High
+T1567.002,Exfiltration to Cloud Storage,Exfiltration,S1,rclone and public file-sharing services described in the advisory,High

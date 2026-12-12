@@ -1,0 +1,2 @@
+indicator_id,indicator_type,indicator_value,source_id,source_context,observed_or_published_date,confidence,status,caveat
+EXAMPLE-001,IPv4,198.51.100.10,NOT-APPLICABLE,Synthetic documentation placeholder only,2026-12-12,High,Not-an-IOC,Reserved documentation IP; not associated with LockBit and not actionable
